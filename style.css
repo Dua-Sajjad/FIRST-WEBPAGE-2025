@@ -1,0 +1,275 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    font-size: 50px;
+    line-height: 64px;
+    color: black;
+}
+
+h2{
+    font-size: 46px;
+    line-height: 54px;
+    color: black;
+}
+
+h4{
+    font-size: 20px;
+    color: black;
+}
+
+h4{
+    font-weight: 700;
+    color: black;
+}
+
+p{
+    font-size: 16px;
+    color: black;
+    margin: 15px 0 20px 0;
+}
+
+.section-p1{
+    padding: 40px 80px;
+
+}
+
+.section-m1{
+    margin: 40px 0;
+}
+
+body{
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    background-color:#8E6A98;
+    justify-content: center;
+    align-items: center;
+}
+
+.cambric{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:35px;
+    font-style:bold;
+    left:10px;
+
+}
+
+.wear{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:35px;
+    font-style:bold;
+    left:10px;
+    color: white;
+}
+
+.navbar >div{
+    margin: 10px;
+    padding: 10px;
+    margin-left: 130px;
+    justify-content: end;
+    align-items: end;
+    font-family:fantasy;
+    color: aquamarine;
+}
+
+.navbar a{
+    text-decoration:none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover{
+    color: black;
+}
+
+.banner{
+    width: 100%;
+    height: 500px;;
+   background-image: url(cmn.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+    margin-top: 30px;
+    color:#6B4E88 ;
+}
+
+.card img{
+    width: 90%;
+    height: 250px;
+    filter: grayscale(1);
+}
+
+.card img:hover{
+    filter: grayscale(0);
+}
+
+
+.card p{
+    padding: 10px 0px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.parentsofcards{
+    display: flex;
+    flex: wrap;
+}
+
+.card button{
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+    background-color: transparent;
+    border-radius: 24px;
+    transition: 0.3s ease;
+    border-color: white;
+}
+
+.card button{
+    border-color: black;
+}
+
+.card{
+    width: 300px;
+    height: max-content;
+    border: 1px solid #A9A2E4;
+    margin-left: 40px;
+    margin-right: 20px;
+    margin-top: 40px;
+    padding: 12px;
+    border-radius: 14px;
+    padding-bottom: 10px;
+    margin-bottom: 70px;
+    border-color: black;
+    
+}
+
+.card:hover{
+    border-color: white;
+}
+
+.card h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: bold;
+    font-size: 25px;
+}
+
+.card p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.heading h1{
+    text-align: center;
+}
+
+.links{
+    display: flex;
+    gap: 40px;
+}
+
+.footer{
+    width: 100%;
+    height: 400px;
+    background-color:#A9A2E4 ;
+    display: flex;
+    padding: 30px 0px;
+    justify-content: center;
+    gap: 12px;
+    
+}
+
+.footer div{
+    width: 300px;
+    height: 100%;
+    padding: 0px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+
+.footer div a{
+    color: white;
+    text-decoration: none;
+}
+
+.footer h2{
+    color: #6B4E88;
+}
+
+.footer h3{
+    color: black;
+}
+
+.footer h3{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.footer div a{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    color: black;
+
+}
+
+.footer div p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    color: black;
+}
+
+.card button:hover{
+    background-color: black;
+    color: white;
+}
+.card-container {
+      display: flex;
+      gap: 20px;
+}
+
+.card:hover {
+      transform: translateY(-5px);
+}
+
+
+.card:nth-child(2) {
+      background: #ffe0f0;
+      border: 2px solid #ff66a3;
+}
+
+.card h2:nth-child(even){
+    color: black;
+}
+
+.card h2:hover{
+    color:#6B4E88;
+}
+
+.card p:nth-child(even){
+     color: black;
+}
+
+.card p:hover{
+    color: palevioletred;
+}
+
+    
